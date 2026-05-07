@@ -1,0 +1,1947 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ns. Delfi Suryani, S.Kep — Registered Nurse</title>
+
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Ns. Delfi Suryani, S.Kep — Registered Nurse" />
+    <meta property="og:description" content="Portfolio profesional perawat lulusan Profesi Ners Universitas Andalas. Kompeten di klinis, terbuka untuk peluang kerja profesional." />
+    <meta property="og:image" content="https://res.cloudinary.com/dzvcpen03/image/upload/q_auto/f_auto/v1778162132/WhatsApp_Image_2026-05-07_at_20.52.56_oy0klj.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ns. Delfi Suryani, S.Kep — Registered Nurse" />
+    <meta name="twitter:description" content="Portfolio profesional perawat lulusan Profesi Ners Universitas Andalas." />
+    <meta name="twitter:image" content="https://res.cloudinary.com/dzvcpen03/image/upload/q_auto/f_auto/v1778162132/WhatsApp_Image_2026-05-07_at_20.52.56_oy0klj.jpg" />
+    <meta name="description" content="Portfolio profesional Ns. Delfi Suryani, S.Kep — perawat lulusan Profesi Ners Universitas Andalas, Padang." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* ============================================
+   DELFI SURYANI — PORTFOLIO CSS
+   ============================================ */
+
+      :root {
+        --bg: #09191f;
+        --bg-card: #0f2430;
+        --bg-card2: #132c3a;
+        --rose: #c97b8a;
+        --rose-dim: rgba(201, 123, 138, 0.18);
+        --rose-line: rgba(201, 123, 138, 0.22);
+        --text: #edf2f7;
+        --muted: #7a9bad;
+        --border: rgba(201, 123, 138, 0.18);
+        --radius: 10px;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: "DM Sans", sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        min-height: 100vh;
+        overflow-x: hidden;
+      }
+
+      .section-label {
+        font-size: 10px;
+        letter-spacing: 3.5px;
+        text-transform: uppercase;
+        color: var(--rose);
+        font-weight: 500;
+        margin-bottom: 10px;
+      }
+
+      /* ── NAV ────────────────────────────────── */
+      .nav {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 14px 40px;
+        background: rgba(9, 25, 31, 0.92);
+        backdrop-filter: blur(12px);
+        border-bottom: 0.5px solid var(--border);
+        transition:
+          padding 0.3s,
+          transform 0.35s ease,
+          opacity 0.35s ease;
+      }
+      .nav.scrolled {
+        padding: 10px 40px;
+      }
+      .nav.nav-hidden {
+        transform: translateY(-110%);
+        opacity: 0;
+      }
+
+      .nav-logo {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 17px;
+        font-weight: 600;
+        color: var(--text);
+        letter-spacing: 0.5px;
+        white-space: nowrap;
+      }
+      .logo-ns {
+        color: var(--rose);
+        font-style: italic;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 28px;
+        list-style: none;
+      }
+      .nav-links a {
+        font-size: 11px;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        color: var(--muted);
+        text-decoration: none;
+        transition: color 0.2s;
+      }
+      .nav-links a:hover {
+        color: var(--rose);
+      }
+
+      .nav-hamburger {
+        display: none;
+        flex-direction: column;
+        gap: 5px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 4px;
+      }
+      .nav-hamburger span {
+        display: block;
+        width: 22px;
+        height: 1.5px;
+        background: var(--text);
+        transition:
+          transform 0.3s,
+          opacity 0.3s;
+      }
+      .nav-hamburger.open span:nth-child(1) {
+        transform: translateY(6.5px) rotate(45deg);
+      }
+      .nav-hamburger.open span:nth-child(2) {
+        opacity: 0;
+      }
+      .nav-hamburger.open span:nth-child(3) {
+        transform: translateY(-6.5px) rotate(-45deg);
+      }
+
+      /* ── HERO ───────────────────────────────── */
+      .hero {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        min-height: 380px;
+        position: relative;
+      }
+      .hero-left {
+        padding: 64px 40px 56px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .hero-tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: var(--rose-dim);
+        border: 0.5px solid var(--rose-line);
+        border-radius: 20px;
+        padding: 6px 16px;
+        font-size: 10px;
+        letter-spacing: 2.5px;
+        text-transform: uppercase;
+        color: var(--rose);
+        margin-bottom: 22px;
+        width: fit-content;
+      }
+      .hero-tag::before {
+        content: "";
+        width: 5px;
+        height: 5px;
+        border-radius: 50%;
+        background: var(--rose);
+      }
+
+      .hero-name {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 52px;
+        font-weight: 600;
+        line-height: 1.05;
+        color: var(--text);
+        margin-bottom: 10px;
+      }
+      .hero-name em {
+        color: var(--rose);
+        font-style: italic;
+      }
+      .hero-degree {
+        font-size: 20px;
+        font-weight: 400;
+        color: var(--muted);
+        vertical-align: super;
+      }
+
+      .hero-title {
+        font-size: 11px;
+        letter-spacing: 2.5px;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin-bottom: 20px;
+      }
+      .hero-desc {
+        font-size: 14px;
+        line-height: 1.85;
+        color: var(--muted);
+        max-width: 320px;
+        margin-bottom: 32px;
+      }
+
+      .hero-cta {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        background: var(--rose);
+        color: var(--bg);
+        padding: 13px 28px;
+        border-radius: 4px;
+        font-size: 11px;
+        font-weight: 500;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        text-decoration: none;
+        width: fit-content;
+        transition:
+          opacity 0.2s,
+          transform 0.2s;
+      }
+      .hero-cta:hover {
+        opacity: 0.88;
+        transform: translateY(-1px);
+      }
+
+      .open-to-work {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        margin-top: 14px;
+        font-size: 11px;
+        letter-spacing: 1px;
+        color: #5ebd8a;
+        font-weight: 500;
+      }
+      .otw-dot {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: #5ebd8a;
+        box-shadow: 0 0 0 0 rgba(94, 189, 138, 0.5);
+        animation: otw-pulse 2s infinite;
+        flex-shrink: 0;
+      }
+      @keyframes otw-pulse {
+        0%   { box-shadow: 0 0 0 0 rgba(94, 189, 138, 0.5); }
+        70%  { box-shadow: 0 0 0 7px rgba(94, 189, 138, 0); }
+        100% { box-shadow: 0 0 0 0 rgba(94, 189, 138, 0); }
+      }
+
+      .hero-right {
+        position: relative;
+        background: linear-gradient(140deg, #0f2430 0%, #162e3e 100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        min-height: 320px;
+      }
+
+      .hero-deco-ring {
+        position: absolute;
+        border-radius: 50%;
+        border: 0.5px solid var(--rose-line);
+      }
+      .ring-1 {
+        width: 280px;
+        height: 280px;
+        top: -60px;
+        right: -60px;
+      }
+      .ring-2 {
+        width: 160px;
+        height: 160px;
+        bottom: 30px;
+        left: 30px;
+        opacity: 0.5;
+      }
+
+      .hero-photo-wrap {
+        position: relative;
+        z-index: 2;
+      }
+
+      .hero-photo-placeholder {
+        width: 260px;
+        height: 340px;
+        border-radius: var(--radius);
+        overflow: hidden;
+        border: 1px solid var(--rose-line);
+        box-shadow: 0 8px 40px rgba(201, 123, 138, 0.15);
+      }
+      .hero-photo-placeholder img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: top center;
+        display: block;
+      }
+
+      /* ── STATS BAR ──────────────────────────── */
+      .stats-bar {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        border-top: 0.5px solid var(--border);
+        border-bottom: 0.5px solid var(--border);
+      }
+      .stat-item {
+        padding: 22px 32px;
+        text-align: center;
+        border-right: 0.5px solid var(--border);
+      }
+      .stat-item:last-child {
+        border-right: none;
+      }
+      .stat-number {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 32px;
+        font-weight: 600;
+        color: var(--rose);
+        display: block;
+        line-height: 1;
+        margin-bottom: 4px;
+      }
+      .stat-label {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+
+      /* ── STORY / TIMELINE ───────────────────── */
+      .story-section {
+        padding: 64px 40px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 48px;
+        align-items: start;
+      }
+      .story-heading {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 34px;
+        font-weight: 600;
+        line-height: 1.2;
+        color: var(--text);
+        margin-bottom: 16px;
+      }
+      .story-heading em {
+        color: var(--rose);
+        font-style: italic;
+      }
+      .story-text {
+        font-size: 13px;
+        line-height: 1.9;
+        color: var(--muted);
+      }
+
+      .timeline {
+        display: flex;
+        flex-direction: column;
+      }
+      .timeline-item {
+        display: flex;
+        gap: 18px;
+        padding-bottom: 28px;
+        position: relative;
+      }
+      .timeline-item:not(:last-child)::after {
+        content: "";
+        position: absolute;
+        left: 19px;
+        top: 42px;
+        width: 1px;
+        height: calc(100% - 42px);
+        background: var(--rose-line);
+      }
+      .timeline-dot {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: var(--rose-dim);
+        border: 1px solid var(--rose-line);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        color: var(--rose);
+      }
+      .timeline-year {
+        font-size: 10px;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        color: var(--rose);
+        margin-bottom: 2px;
+      }
+      .timeline-title {
+        font-size: 14px;
+        font-weight: 500;
+        color: var(--text);
+        margin-bottom: 2px;
+      }
+      .timeline-sub {
+        font-size: 12px;
+        color: var(--muted);
+      }
+
+      /* ── EXPERIENCE ─────────────────────────── */
+      .exp-section {
+        padding: 0 40px 64px;
+      }
+      .exp-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+        margin-top: 20px;
+      }
+      .exp-card {
+        background: var(--bg-card);
+        border: 0.5px solid var(--border);
+        border-radius: var(--radius);
+        padding: 22px;
+        position: relative;
+        overflow: hidden;
+        transition: border-color 0.2s;
+      }
+      .exp-card:hover {
+        border-color: var(--rose);
+      }
+      .exp-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 3px;
+        height: 100%;
+        background: var(--rose);
+        opacity: 0.55;
+      }
+      .exp-photo-slot {
+        width: 100%;
+        height: 260px;
+        background: var(--rose-dim);
+        border: 0.5px dashed var(--rose-line);
+        border-radius: 6px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        color: rgba(201, 123, 138, 0.5);
+        font-size: 11px;
+        margin-bottom: 14px;
+        letter-spacing: 1px;
+        overflow: hidden;
+      }
+      .exp-photo-slot img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 6px;
+      }
+      .exp-duration {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        color: var(--rose);
+        margin-bottom: 4px;
+      }
+      .exp-place {
+        font-size: 14px;
+        font-weight: 500;
+        color: var(--text);
+        margin-bottom: 6px;
+      }
+      .exp-desc {
+        font-size: 12px;
+        line-height: 1.75;
+        color: var(--muted);
+      }
+
+      /* ── CERTIFICATES ───────────────────────── */
+      .cert-section {
+        padding: 0 40px 64px;
+      }
+
+      .cert-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 20px;
+        justify-content: center;
+      }
+
+      /* setiap card lebar fixed, otomatis center kalau jumlah ganjil */
+      .cert-card {
+        background: var(--bg-card);
+        border: 0.5px solid var(--border);
+        border-radius: var(--radius);
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 0;
+        transition:
+          border-color 0.2s,
+          transform 0.2s;
+        width: calc(50% - 6px);
+        min-width: 200px;
+        max-width: 400px;
+        overflow: hidden;
+      }
+      .cert-card:hover {
+        border-color: var(--rose);
+        transform: translateY(-2px);
+      }
+      a.cert-card {
+        cursor: pointer;
+      }
+
+      /* image preview area */
+      .cert-img-wrap {
+        width: 100%;
+        height: 300px;
+        overflow: hidden;
+        background: var(--bg-card2);
+        flex-shrink: 0;
+      }
+      .cert-img-wrap img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.3s;
+      }
+      .cert-card:hover .cert-img-wrap img {
+        transform: scale(1.04);
+      }
+      .cert-img-placeholder {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: rgba(201, 123, 138, 0.35);
+      }
+      .cert-info {
+        padding: 14px 16px 16px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 6px;
+        width: 100%;
+      }
+
+      .cert-icon {
+        width: 36px;
+        height: 36px;
+        background: var(--rose-dim);
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--rose);
+      }
+      .cert-name {
+        font-size: 12px;
+        font-weight: 500;
+        color: var(--text);
+        line-height: 1.35;
+      }
+      .cert-issuer {
+        font-size: 11px;
+        color: var(--muted);
+      }
+      .cert-badge {
+        font-size: 10px;
+        letter-spacing: 1px;
+        color: var(--rose);
+        background: var(--rose-dim);
+        border: 0.5px solid var(--rose-line);
+        padding: 3px 10px;
+        border-radius: 20px;
+      }
+
+      /* ── GALLERY ────────────────────────────── */
+      .gallery-section {
+        padding: 0 40px 64px;
+      }
+
+      .gallery-showcase {
+        margin-top: 20px;
+        display: flex;
+        gap: 12px;
+        height: clamp(360px, 50vw, 560px);
+        position: relative;
+        overflow: hidden;
+      }
+
+      /* highlight = foto gede di kiri */
+      .gallery-highlight {
+        flex: 0 0 50%;
+        min-width: 0;
+        border-radius: var(--radius);
+        overflow: hidden;
+        position: relative;
+        border: 0.5px solid var(--border);
+        transition: border-color 0.3s;
+        cursor: pointer;
+      }
+      .gallery-highlight:hover {
+        border-color: var(--rose);
+      }
+      .gallery-highlight img,
+      .gallery-highlight .gallery-ph {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        display: block;
+        position: relative;
+        z-index: 1;
+      }
+
+      /* blurred bg fill — same image, scaled up behind */
+      .gallery-highlight::before {
+        content: "";
+        position: absolute;
+        inset: -20px;
+        background-image: var(--hl-bg);
+        background-size: cover;
+        background-position: center;
+        filter: blur(24px) brightness(0.55) saturate(1.2);
+        transform: scale(1.05);
+        z-index: 0;
+      }
+      .gallery-highlight .gallery-ph {
+        background: var(--bg-card);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        color: rgba(201, 123, 138, 0.45);
+        font-size: 11px;
+        letter-spacing: 1px;
+      }
+
+      /* strip kecil di kanan — infinite loop strip */
+      .gallery-strip-wrap {
+        flex: 1 1 auto;
+        overflow: hidden;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+      }
+
+      /* mask fade atas-bawah biar keliatan smooth */
+      .gallery-strip-wrap::before,
+      .gallery-strip-wrap::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        height: 40px;
+        z-index: 2;
+        pointer-events: none;
+      }
+      .gallery-strip-wrap::before {
+        top: 0;
+        background: linear-gradient(to bottom, var(--bg) 0%, transparent 100%);
+      }
+      .gallery-strip-wrap::after {
+        bottom: 0;
+        background: linear-gradient(to top, var(--bg) 0%, transparent 100%);
+      }
+
+      .gallery-strip {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        /* JS akan set translateY untuk animasi loop */
+        will-change: transform;
+      }
+
+      .gallery-thumb {
+        flex: 0 0 140px;
+        height: 140px;
+        border-radius: 8px;
+        overflow: hidden;
+        border: 0.5px solid var(--border);
+        cursor: pointer;
+        transition:
+          border-color 0.2s,
+          opacity 0.2s;
+        position: relative;
+      }
+      .gallery-thumb:hover {
+        border-color: var(--rose);
+      }
+      .gallery-thumb.active {
+        border-color: var(--rose);
+        opacity: 1;
+      }
+      .gallery-thumb img,
+      .gallery-thumb .gallery-ph {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        pointer-events: none;
+      }
+      .gallery-thumb .gallery-ph {
+        background: var(--bg-card);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        color: rgba(201, 123, 138, 0.4);
+        font-size: 10px;
+        letter-spacing: 1px;
+      }
+
+      /* nav panah di bawah highlight */
+      .gallery-nav {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-top: 12px;
+      }
+      .gallery-nav-btn {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        background: var(--bg-card);
+        border: 0.5px solid var(--border);
+        color: var(--rose);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition:
+          background 0.2s,
+          border-color 0.2s;
+      }
+      .gallery-nav-btn:hover {
+        background: var(--rose-dim);
+        border-color: var(--rose);
+      }
+
+      .gallery-counter {
+        font-size: 11px;
+        color: var(--muted);
+        letter-spacing: 1px;
+        flex: 1;
+      }
+
+      /* ── CONTACT ────────────────────────────── */
+      .contact-section {
+        padding: 52px 40px;
+        background: var(--bg-card);
+        border-top: 0.5px solid var(--border);
+      }
+
+      .contact-inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 24px;
+        flex-wrap: wrap;
+        margin-bottom: 28px;
+      }
+
+      .contact-heading {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 28px;
+        font-weight: 600;
+        color: var(--text);
+        margin-bottom: 4px;
+      }
+      .contact-sub {
+        font-size: 13px;
+        color: var(--muted);
+      }
+
+      .contact-links {
+        display: flex;
+        gap: 12px;
+      }
+      .contact-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 11px 22px;
+        border-radius: 4px;
+        font-size: 11px;
+        font-weight: 500;
+        letter-spacing: 1.2px;
+        text-transform: uppercase;
+        text-decoration: none;
+        transition:
+          opacity 0.2s,
+          transform 0.2s;
+        cursor: pointer;
+      }
+      .contact-btn:hover {
+        opacity: 0.85;
+        transform: translateY(-1px);
+      }
+      .contact-btn.primary {
+        background: var(--rose);
+        color: var(--bg);
+      }
+      .contact-btn.secondary {
+        background: transparent;
+        border: 0.5px solid var(--rose-line);
+        color: var(--rose);
+      }
+
+      /* sosmed row di bawah */
+      .social-row {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        border-top: 0.5px solid var(--border);
+        padding-top: 24px;
+      }
+      .social-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 16px;
+        border-radius: 4px;
+        font-size: 11px;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        text-decoration: none;
+        color: var(--muted);
+        background: transparent;
+        border: 0.5px solid var(--border);
+        transition:
+          color 0.2s,
+          border-color 0.2s,
+          background 0.2s;
+      }
+      .social-link:hover {
+        color: var(--rose);
+        border-color: var(--rose-line);
+        background: var(--rose-dim);
+      }
+      .social-link svg {
+        opacity: 0.75;
+      }
+      .social-link:hover svg {
+        opacity: 1;
+      }
+
+      /* ============================================
+   RESPONSIVE
+   ============================================ */
+      @media (max-width: 768px) {
+        .nav {
+          padding: 14px 20px;
+        }
+        .nav-hamburger {
+          display: flex;
+        }
+        .nav-links {
+          display: none;
+          position: absolute;
+          top: 100%;
+          left: 0;
+          right: 0;
+          background: rgba(9, 25, 31, 0.98);
+          backdrop-filter: blur(12px);
+          flex-direction: column;
+          padding: 16px 20px 20px;
+          gap: 0;
+          border-bottom: 0.5px solid var(--border);
+        }
+        .nav-links.open {
+          display: flex;
+        }
+        .nav-links li {
+          border-bottom: 0.5px solid var(--border);
+        }
+        .nav-links a {
+          display: block;
+          padding: 12px 4px;
+          font-size: 12px;
+        }
+
+        .hero {
+          grid-template-columns: 1fr;
+          min-height: auto;
+        }
+        .hero-left {
+          padding: 48px 20px 32px;
+        }
+        .hero-name {
+          font-size: 38px;
+        }
+        .hero-right {
+          min-height: 220px;
+          order: -1;
+        }
+        .hero-photo-placeholder {
+          width: 160px;
+          height: 210px;
+        }
+        .ring-1 {
+          width: 200px;
+          height: 200px;
+        }
+        .ring-2 {
+          width: 100px;
+          height: 100px;
+        }
+
+        .stats-bar {
+          grid-template-columns: repeat(3, 1fr);
+        }
+        .stat-item {
+          padding: 16px 10px;
+        }
+        .stat-number {
+          font-size: 24px;
+        }
+        .stat-label {
+          font-size: 9px;
+        }
+
+        .story-section {
+          grid-template-columns: 1fr;
+          gap: 32px;
+          padding: 48px 20px;
+          max-width: 100%;
+        }
+        .exp-section {
+          padding: 0 20px 48px;
+        }
+        .exp-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .cert-section {
+          padding: 0 20px 48px;
+        }
+        .cert-card {
+          width: calc(50% - 6px);
+          max-width: 100%;
+        }
+
+        .gallery-section {
+          padding: 0 20px 48px;
+        }
+        .gallery-showcase {
+          height: 260px;
+        }
+        .gallery-highlight {
+          flex: 1 1 auto;
+          min-width: 0;
+        }
+        .gallery-strip-wrap {
+          flex: 0 0 80px;
+        }
+        .gallery-thumb {
+          flex: 0 0 74px;
+          height: 74px;
+        }
+
+        .contact-section {
+          padding: 40px 20px;
+        }
+        .contact-inner {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 20px;
+        }
+      }
+
+      /* ── FADE-IN ON SCROLL ──────────────────── */
+      .fade-up {
+        opacity: 0;
+        transform: translateY(28px);
+        transition:
+          opacity 0.6s ease,
+          transform 0.6s ease;
+      }
+      .fade-up.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* stagger untuk child elements dalam satu parent */
+      .fade-up:nth-child(2) { transition-delay: 0.1s; }
+      .fade-up:nth-child(3) { transition-delay: 0.2s; }
+      .fade-up:nth-child(4) { transition-delay: 0.3s; }
+      .fade-up:nth-child(5) { transition-delay: 0.4s; }
+
+      @media (max-width: 420px) {
+        .hero-name {
+          font-size: 32px;
+        }
+        .cert-card {
+          width: 100%;
+          max-width: 100%;
+        }
+        .contact-links {
+          flex-direction: column;
+          width: 100%;
+        }
+        .contact-btn {
+          justify-content: center;
+        }
+        .gallery-showcase {
+          flex-direction: column;
+          height: auto;
+        }
+        .gallery-highlight {
+          flex: none;
+          height: 220px;
+          width: 100%;
+        }
+        .gallery-strip-wrap {
+          flex-direction: row;
+          height: 90px;
+        }
+        .gallery-strip {
+          flex-direction: row;
+        }
+        .gallery-thumb {
+          flex: 0 0 80px;
+          height: 80px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav class="nav" id="navbar">
+      <div class="nav-logo"><span class="logo-ns">Ns.</span> Delfi Suryani</div>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#experience">Pengalaman</a></li>
+        <li><a href="#certificates">Sertifikat</a></li>
+        <li><a href="#gallery">Galeri</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="about">
+      <div class="hero-left">
+        <p class="hero-tag">Registered Nurse</p>
+        <h1 class="hero-name">
+          Ns. Delfi<br /><em>Suryani</em
+          ><span class="hero-degree">, S.Kep</span>
+        </h1>
+        <p class="hero-title">Perawat · Profesional Kesehatan</p>
+        <p class="hero-desc">
+          Lulusan profesi Ners dengan ketertarikan tulus untuk membantu orang
+          lain dan terus belajar. Teliti, mudah beradaptasi, dan siap berkembang
+          di dunia kerja profesional — baik di klinis maupun bidang lainnya.
+        </p>
+        <a
+          class="hero-cta"
+          href="https://drive.google.com/uc?export=download&id=1Ra5yRNvhLr3VHY1PVPpEFJ7ZJzQgypll"
+          download
+        >
+          <svg
+            width="14"
+            height="14"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          Unduh CV
+        </a>
+        <div class="open-to-work">
+          <span class="otw-dot"></span>
+          Terbuka untuk peluang kerja
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-deco-ring ring-1"></div>
+        <div class="hero-deco-ring ring-2"></div>
+        <div class="hero-photo-wrap">
+          <div class="hero-photo-placeholder">
+            <img
+              src="https://res.cloudinary.com/dzvcpen03/image/upload/q_auto/f_auto/v1778162132/WhatsApp_Image_2026-05-07_at_20.52.56_oy0klj.jpg"
+              alt="Ns. Delfi Suryani"
+              loading="eager"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <div class="stats-bar">
+      <div class="stat-item fade-up">
+        <span class="stat-number">4+</span>
+        <span class="stat-label">Tahun Pendidikan</span>
+      </div>
+      <div class="stat-item fade-up">
+        <span class="stat-number">4</span>
+        <span class="stat-label">Sertifikat</span>
+      </div>
+      <div class="stat-item fade-up">
+        <span class="stat-number" style="font-size:20px; line-height:1.3;">🏆 Juara 1</span>
+        <span class="stat-label">Poster Competition Internasional</span>
+      </div>
+    </div>
+
+    <!-- STORY / TIMELINE -->
+    <section class="story-section">
+      <div class="story-left fade-up">
+        <p class="section-label">Her Story</p>
+        <h2 class="story-heading">
+          Perjalanan menjadi<br /><em>perawat</em> yang berdedikasi
+        </h2>
+        <p class="story-text"></p>
+        <p class="story-text">
+          Saya lulusan profesi Ners yang sudah lama tertarik untuk membantu
+          orang lain dan terus belajar hal baru. Selama kuliah, saya sadar kalau
+          keperawatan punya peluang karier yang luas — nggak cuma di klinis,
+          tapi juga di administrasi, operasional, customer service, sampai
+          content dan creative. Saya orang yang teliti, mudah beradaptasi, suka
+          kerja sama dalam tim, dan siap berkembang di dunia kerja profesional.
+        </p>
+      </div>
+      <div class="timeline fade-up">
+        <div class="timeline-item">
+          <div class="timeline-dot">
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+            >
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+              <path d="M6 12v5c3 3 9 3 12 0v-5" />
+            </svg>
+          </div>
+          <div class="timeline-content">
+            <p class="timeline-year">Juli 2020 – Januari 2025</p>
+            <p class="timeline-title">S1 Keperawatan</p>
+            <p class="timeline-sub">Universitas Andalas, Padang</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot">
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+            >
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+            </svg>
+          </div>
+          <div class="timeline-content">
+            <p class="timeline-year">Februari 2025 – April 2026</p>
+            <p class="timeline-title">Profesi Ners</p>
+            <p class="timeline-sub">Universitas Andalas, Padang</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot">
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+            >
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+              <polyline points="9 22 9 12 15 12 15 22" />
+            </svg>
+          </div>
+          <div class="timeline-content">
+            <p class="timeline-year">2026</p>
+            <p class="timeline-title">Praktik Klinik Profesi Ners</p>
+            <p class="timeline-sub">RSUP Dr. M. Djamil, Padang</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="exp-section" id="experience">
+      <p class="section-label">Pengalaman</p>
+      <div class="exp-grid fade-up">
+        <div class="exp-card">
+          <div class="exp-photo-slot">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+            >
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <circle cx="8.5" cy="8.5" r="1.5" />
+              <polyline points="21 15 16 10 5 21" />
+            </svg>
+            <img
+              src="https://res.cloudinary.com/dzvcpen03/image/upload/q_auto/f_auto/v1778164988/yyvjxbsfzdcuuywczbfj_oincae.jpg"
+              alt="Foto RS"
+              loading="lazy"
+            />
+          </div>
+          <p class="exp-duration">2026</p>
+          <p class="exp-place">RSUP Dr. M. Djamil, Padang</p>
+          <p class="exp-desc">
+            Praktik klinik profesi Ners — menjalankan asuhan keperawatan
+            komprehensif di berbagai unit layanan rumah sakit rujukan nasional.
+          </p>
+        </div>
+        <div class="exp-card">
+          <div class="exp-photo-slot">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+            >
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <circle cx="8.5" cy="8.5" r="1.5" />
+              <polyline points="21 15 16 10 5 21" />
+            </svg>
+            <img
+              src="https://res.cloudinary.com/dzvcpen03/image/upload/q_auto/f_auto/v1778165877/unand_qo0zdw.jpg"
+              alt="Foto Kampus"
+              loading="lazy"
+            />
+          </div>
+          <p class="exp-duration">Juli 2020 – April 2026</p>
+          <p class="exp-place">Universitas Andalas, Padang</p>
+          <p class="exp-desc">
+            Menyelesaikan S1 Keperawatan dan Profesi Ners di Fakultas
+            Keperawatan Universitas Andalas. Aktif di organisasi kemahasiswaan
+            BEM FKEP sebagai Staff Divisi Pubdok.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section class="cert-section" id="certificates">
+      <p class="section-label">Sertifikat</p>
+      <div class="cert-grid fade-up">
+        <!-- BTCLS -->
+        <a
+          class="cert-card"
+          href="https://res.cloudinary.com/dzvcpen03/image/upload/q_auto/f_auto/v1778166709/sertifikat31303933-3838-4130-b937-303233323938_page-0001_noj0ad.jpg"
+          target="_blank"
+          rel="noopener"
+          title="Lihat Sertifikat BTCLS"
+          style="text-decoration: none"
+        >
+          <div class="cert-img-wrap">
+            <img
+              src="https://res.cloudinary.com/dzvcpen03/image/upload/q_auto/f_auto/v1778166709/sertifikat31303933-3838-4130-b937-303233323938_page-0001_noj0ad.jpg"
+              alt="Sertifikat BTCLS"
+              loading="lazy"
+            />
+          </div>
+          <div class="cert-info">
+            <div class="cert-icon">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              >
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+              </svg>
+            </div>
+            <p class="cert-name">BTCLS</p>
+            <p class="cert-issuer">Pelatihan Basic Trauma and Cardiac Life Support</p>
+            <span class="cert-badge">2024</span>
+          </div>
+        </a>
+
+        <!-- BEM FKEP – Staff Pubdok -->
+        <a
+          class="cert-card"
+          href="https://res.cloudinary.com/dzvcpen03/image/upload/q_auto/f_auto/v1778166725/WhatsApp_Image_2026-05-07_at_22.02.02_lozgau.jpg"
+          target="_blank"
+          rel="noopener"
+          title="Lihat Sertifikat BEM FKEP"
+          style="text-decoration: none"
+        >
+          <div class="cert-img-wrap">
+            <img
+              src="https://res.cloudinary.com/dzvcpen03/image/upload/q_auto/f_auto/v1778166725/WhatsApp_Image_2026-05-07_at_22.02.02_lozgau.jpg"
+              alt="Sertifikat BEM FKEP"
+              loading="lazy"
+            />
+          </div>
+          <div class="cert-info">
+            <div class="cert-icon">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              >
+                <circle cx="12" cy="8" r="7" />
+                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
+              </svg>
+            </div>
+            <p class="cert-name">Staff Divisi Pubdok – BEM FKEP</p>
+            <p class="cert-issuer">Fakultas Keperawatan Unand</p>
+            <span class="cert-badge">2022</span>
+          </div>
+        </a>
+
+        <!-- Kepanitiaan Pubdok – FKEP Goes to School -->
+        <a
+          class="cert-card"
+          href="https://res.cloudinary.com/dzvcpen03/image/upload/q_auto/f_auto/v1778166700/45_Delfi_Suryani_1__page-0001_wzaswn.jpg"
+          target="_blank"
+          rel="noopener"
+          title="Lihat Sertifikat Kepanitiaan"
+          style="text-decoration: none"
+        >
+          <div class="cert-img-wrap">
+            <img
+              src="https://res.cloudinary.com/dzvcpen03/image/upload/q_auto/f_auto/v1778166700/45_Delfi_Suryani_1__page-0001_wzaswn.jpg"
+              alt="Sertifikat Kepanitiaan"
+              loading="lazy"
+            />
+          </div>
+          <div class="cert-info">
+            <div class="cert-icon">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              >
+                <path
+                  d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                />
+                <polyline points="14 2 14 8 20 8" />
+              </svg>
+            </div>
+            <p class="cert-name">Panitia Pubdok – FKEP Goes to School</p>
+            <p class="cert-issuer">Fakultas Keperawatan Unand</p>
+            <span class="cert-badge">2021</span>
+          </div>
+        </a>
+
+        <!-- First Winner Poster Competition -->
+        <a
+          class="cert-card"
+          href="https://res.cloudinary.com/dzvcpen03/image/upload/q_auto/f_auto/v1778166717/Certificate_to_Universitas_Andalas_Delfi_Suryani_page-0001_eoxyz9.jpg"
+          target="_blank"
+          rel="noopener"
+          title="Lihat Sertifikat Juara 1 Poster"
+          style="text-decoration: none"
+        >
+          <div class="cert-img-wrap">
+            <img
+              src="https://res.cloudinary.com/dzvcpen03/image/upload/q_auto/f_auto/v1778166717/Certificate_to_Universitas_Andalas_Delfi_Suryani_page-0001_eoxyz9.jpg"
+              alt="Sertifikat Juara 1 Poster"
+              loading="lazy"
+            />
+          </div>
+          <div class="cert-info">
+            <div class="cert-icon">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              >
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+                />
+              </svg>
+            </div>
+            <p class="cert-name">First Winner – Poster Competition</p>
+            <p class="cert-issuer">Final Conference Build Project</p>
+            <span class="cert-badge">2023</span>
+          </div>
+        </a>
+
+        <a
+          class="cert-card"
+          href="https://res.cloudinary.com/dzvcpen03/image/upload/q_auto/f_auto/v1778167045/WhatsApp_Image_2026-05-07_at_22.17.13_mb6rdc.jpg"
+          target="_blank"
+          rel="noopener"
+          title="Lihat Sertifikat Disaster Management Event VII"
+          style="text-decoration: none"
+        >
+          <div class="cert-img-wrap">
+            <img
+              src="https://res.cloudinary.com/dzvcpen03/image/upload/q_auto/f_auto/v1778167045/WhatsApp_Image_2026-05-07_at_22.17.13_mb6rdc.jpg"
+              alt="Sertifikat Disaster Management Event VII"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="cert-info">
+            <div class="cert-icon">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              >
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+                />
+              </svg>
+            </div>
+
+            <p class="cert-name">Disaster Management - Event VII</p>
+            <p class="cert-issuer">
+              KOSBEMA Universitas Andalas as PDD Member
+            </p>
+            <span class="cert-badge">2023</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery-section" id="gallery">
+      <p class="section-label">Galeri</p>
+
+      <div class="gallery-showcase fade-up">
+        <!-- highlight gede kiri -->
+        <div class="gallery-highlight" id="galleryHighlight">
+          <div class="gallery-ph">
+            <svg
+              width="28"
+              height="28"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.2"
+            >
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <circle cx="8.5" cy="8.5" r="1.5" />
+              <polyline points="21 15 16 10 5 21" />
+            </svg>
+            <span>Foto Highlight</span>
+          </div>
+        </div>
+
+        <!-- strip kecil kanan — infinite scroll vertikal -->
+        <div class="gallery-strip-wrap">
+          <div class="gallery-strip" id="galleryStrip">
+            <!-- thumbs di-generate JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- nav -->
+      <div class="gallery-nav">
+        <button class="gallery-nav-btn" id="galPrev" aria-label="Sebelumnya">
+          <svg
+            width="14"
+            height="14"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+        </button>
+        <button class="gallery-nav-btn" id="galNext" aria-label="Berikutnya">
+          <svg
+            width="14"
+            height="14"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <polyline points="9 18 15 12 9 6" />
+          </svg>
+        </button>
+        <span class="gallery-counter" id="galCounter">1 / 8</span>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+      <div class="contact-inner">
+        <div class="contact-left">
+          <p class="section-label">Kontak</p>
+          <h3 class="contact-heading">Let's Connect</h3>
+          <p class="contact-sub">delfisuryani0@gmail.com · @delfisy__</p>
+        </div>
+        <div class="contact-links">
+          <a
+            class="contact-btn secondary"
+            href="https://www.linkedin.com/in/delfi-suryani-128052362"
+            target="_blank"
+          >
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path
+                d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+              />
+              <rect x="2" y="9" width="4" height="12" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+            LinkedIn
+          </a>
+          <a class="contact-btn primary" href="mailto:delfisuryani0@gmail.com">
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path
+                d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+              />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+            Email
+          </a>
+        </div>
+      </div>
+
+      <!-- sosmed row -->
+      <div class="social-row">
+        <a
+          class="social-link"
+          href="https://instagram.com/delfisy__"
+          target="_blank"
+        >
+          <svg
+            width="14"
+            height="14"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+          </svg>
+          Instagram
+        </a>
+        <a
+          class="social-link"
+          href="https://www.linkedin.com/in/delfi-suryani-128052362"
+          target="_blank"
+        >
+          <svg
+            width="14"
+            height="14"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path
+              d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+            />
+            <rect x="2" y="9" width="4" height="12" />
+            <circle cx="4" cy="4" r="2" />
+          </svg>
+          LinkedIn
+        </a>
+        <a
+          class="social-link"
+          href="https://wa.me/6281363337105"
+          target="_blank"
+        >
+          <svg
+            width="14"
+            height="14"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path
+              d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
+            />
+          </svg>
+          WhatsApp
+        </a>
+        <a class="social-link" href="mailto:delfisuryani0@gmail.com">
+          <svg
+            width="14"
+            height="14"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path
+              d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+            />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+          Email
+        </a>
+      </div>
+    </section>
+
+    <script>
+      // ============================================================
+      //  FADE-IN ON SCROLL — IntersectionObserver
+      // ============================================================
+      const fadeEls = document.querySelectorAll(".fade-up");
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              observer.unobserve(entry.target); // trigger sekali aja
+            }
+          });
+        },
+        { threshold: 0.12 }
+      );
+      fadeEls.forEach((el) => observer.observe(el));
+
+      // ============================================================
+      //  NAV — sticky scroll + hamburger
+      // ============================================================
+      const navbar = document.getElementById("navbar");
+      const hamburger = document.getElementById("hamburger");
+      const navLinks = document.getElementById("navLinks");
+
+      let lastScrollY = window.scrollY;
+
+      window.addEventListener("scroll", () => {
+        const currentY = window.scrollY;
+        navbar.classList.toggle("scrolled", currentY > 40);
+        if (currentY > lastScrollY && currentY > 80) {
+          navbar.classList.add("nav-hidden");
+        } else {
+          navbar.classList.remove("nav-hidden");
+        }
+        lastScrollY = currentY;
+      });
+
+      hamburger.addEventListener("click", () => {
+        hamburger.classList.toggle("open");
+        navLinks.classList.toggle("open");
+      });
+
+      // close menu on link click
+      navLinks.querySelectorAll("a").forEach((a) => {
+        a.addEventListener("click", () => {
+          hamburger.classList.remove("open");
+          navLinks.classList.remove("open");
+        });
+      });
+
+      // ============================================================
+      //  GALLERY — infinite loop strip + highlight
+      // ============================================================
+
+      /**
+       * Data foto gallery.
+       * Ganti `src` dengan URL foto asli, atau hapus `src` untuk placeholder.
+       * `label` = teks placeholder kalau ga ada foto.
+       */
+      const galleryData = [
+        {
+          src: "https://res.cloudinary.com/dzvcpen03/image/upload/q_auto/f_auto/v1778168028/WhatsApp_Image_2026-05-07_at_22.32.49_xepprp.jpg",
+          label: "Foto 1",
+        },
+        {
+          src: "https://res.cloudinary.com/dzvcpen03/image/upload/q_auto/f_auto/v1778168033/WhatsApp_Image_2026-05-07_at_22.30.37_rdiwmj.jpg",
+          label: "Foto 2",
+        },
+        {
+          src: "https://res.cloudinary.com/dzvcpen03/image/upload/q_auto/f_auto/v1778168040/WhatsApp_Image_2026-05-07_at_22.27.07_jjnvvt.jpg",
+          label: "Foto 3",
+        },
+        {
+          src: "https://res.cloudinary.com/dzvcpen03/image/upload/q_auto/f_auto/v1778168043/WhatsApp_Image_2026-05-07_at_22.24.29_qhrqqk.jpg",
+          label: "Foto 4",
+        },
+        {
+          src: "https://res.cloudinary.com/dzvcpen03/image/upload/q_auto/f_auto/v1778168046/WhatsApp_Image_2026-05-07_at_22.24.28_anltdx.jpg",
+          label: "Foto 5",
+        },
+        {
+          src: "https://res.cloudinary.com/dzvcpen03/image/upload/q_auto/f_auto/v1778168049/WhatsApp_Image_2026-05-07_at_22.24.28_1_meb0ys.jpg",
+          label: "Foto 6",
+        },
+        {
+          src: "https://res.cloudinary.com/dzvcpen03/image/upload/q_auto/f_auto/v1778168724/WhatsApp_Image_2026-05-07_at_22.44.20_lyq5qz.jpg",
+          label: "Foto 7",
+        },
+        {
+          src: "https://res.cloudinary.com/dzvcpen03/image/upload/q_auto/f_auto/v1778170313/WhatsApp_Image_2026-05-07_at_23.11.08_i3tlfs.jpg",
+          label: "Foto 8",
+        },
+      ];
+      // contoh dengan URL:
+      // { src: 'https://...', label: 'Foto 1' }
+
+      const THUMB_H = 140; // height thumb px
+      const THUMB_GAP = 10; // gap px
+      const STEP = THUMB_H + THUMB_GAP;
+      const SPEED = 0.4; // px per frame — makin gede makin cepet
+
+      const highlight = document.getElementById("galleryHighlight");
+      const strip = document.getElementById("galleryStrip");
+      const counter = document.getElementById("galCounter");
+      const btnPrev = document.getElementById("galPrev");
+      const btnNext = document.getElementById("galNext");
+
+      const N = galleryData.length;
+      let currentIdx = 0;
+      let offsetY = 0; // current translateY
+      let targetY = 0; // target translateY (snapped)
+      let rafId = null;
+      let autoTimer = null;
+      const AUTO_MS = 3000; // ganti highlight tiap 3 detik
+
+      // ── Build thumbs: clone 3x untuk seamless loop
+      function makePh(label) {
+        return `<div class="gallery-ph">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+        <rect x="3" y="3" width="18" height="18" rx="2"/>
+        <circle cx="8.5" cy="8.5" r="1.5"/>
+        <polyline points="21 15 16 10 5 21"/>
+      </svg>
+      <span>${label}</span>
+    </div>`;
+      }
+
+      // Bikin 3 set: set tengah = canonical, set atas & bawah = clone
+      // Supaya bisa infinite loop scroll
+      const sets = 3;
+      for (let s = 0; s < sets; s++) {
+        galleryData.forEach((item, i) => {
+          const div = document.createElement("div");
+          div.className = "gallery-thumb";
+          div.dataset.realIdx = i;
+          div.dataset.set = s;
+          if (item.src) {
+            div.innerHTML = `<img src="${item.src}" alt="${item.label}" loading="lazy">`;
+          } else {
+            div.innerHTML = makePh(item.label);
+          }
+          div.addEventListener("click", () => {
+            jumpTo(i);
+            resetAuto();
+          });
+          strip.appendChild(div);
+        });
+      }
+
+      const allThumbs = strip.querySelectorAll(".gallery-thumb");
+      const totalH = N * STEP; // total height of 1 set
+
+      // Mulai di tengah set supaya bisa scroll dua arah
+      offsetY = totalH; // start di set index 1 (tengah)
+      targetY = offsetY;
+      strip.style.transform = `translateY(-${offsetY}px)`;
+
+      function updateHighlight(idx) {
+        const item = galleryData[idx];
+        if (item && item.src) {
+          highlight.innerHTML = `<img src="${item.src}" alt="${item.label}">`;
+          highlight.style.setProperty("--hl-bg", `url('${item.src}')`);
+        } else {
+          highlight.innerHTML = `<div class="gallery-ph">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+          <rect x="3" y="3" width="18" height="18" rx="2"/>
+          <circle cx="8.5" cy="8.5" r="1.5"/>
+          <polyline points="21 15 16 10 5 21"/>
+        </svg>
+        <span>${item ? item.label : "Foto"}</span>
+      </div>`;
+        }
+        counter.textContent = `${idx + 1} / ${N}`;
+
+        // update active thumb di semua set
+        allThumbs.forEach((t) => {
+          t.classList.toggle("active", parseInt(t.dataset.realIdx) === idx);
+        });
+      }
+
+      function jumpTo(idx) {
+        currentIdx = ((idx % N) + N) % N;
+
+        // Set targetY ke posisi di set tengah (set 1)
+        targetY = totalH + currentIdx * STEP;
+
+        updateHighlight(currentIdx);
+        startRaf();
+      }
+
+      // RAF: smooth lerp ke targetY + infinite loop reset
+      function startRaf() {
+        if (rafId) return;
+        rafId = requestAnimationFrame(tick);
+      }
+
+      function tick() {
+        // lerp
+        const diff = targetY - offsetY;
+        if (Math.abs(diff) < 0.5) {
+          offsetY = targetY;
+          strip.style.transform = `translateY(-${offsetY}px)`;
+
+          // Loop reset: kalau udah jauh dari set tengah, teleport
+          if (offsetY < totalH * 0.5) {
+            offsetY += totalH;
+            targetY += totalH;
+          } else if (offsetY >= totalH * 2.5) {
+            offsetY -= totalH;
+            targetY -= totalH;
+          }
+          strip.style.transform = `translateY(-${offsetY}px)`;
+          rafId = null;
+          return;
+        }
+
+        offsetY += diff * 0.14;
+        strip.style.transform = `translateY(-${offsetY}px)`;
+
+        // Loop boundary check mid-animation
+        if (offsetY < totalH * 0.5) {
+          offsetY += totalH;
+          targetY += totalH;
+        } else if (offsetY >= totalH * 2.5) {
+          offsetY -= totalH;
+          targetY -= totalH;
+        }
+
+        rafId = requestAnimationFrame(tick);
+      }
+
+      function goNext() {
+        jumpTo((currentIdx + 1) % N);
+      }
+      function goPrev() {
+        jumpTo((currentIdx - 1 + N) % N);
+      }
+
+      btnNext.addEventListener("click", () => {
+        goNext();
+        resetAuto();
+      });
+      btnPrev.addEventListener("click", () => {
+        goPrev();
+        resetAuto();
+      });
+
+      // Keyboard support
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowRight" || e.key === "ArrowDown") {
+          goNext();
+          resetAuto();
+        }
+        if (e.key === "ArrowLeft" || e.key === "ArrowUp") {
+          goPrev();
+          resetAuto();
+        }
+      });
+
+      // Auto-play
+      function startAuto() {
+        autoTimer = setInterval(goNext, AUTO_MS);
+      }
+      function resetAuto() {
+        clearInterval(autoTimer);
+        startAuto();
+      }
+
+      // Init
+      updateHighlight(0);
+      startAuto();
+    </script>
+  </body>
+</html>
